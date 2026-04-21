@@ -1,0 +1,8 @@
+Document: python-asyncinotify
+Title: python-asyncinotify documentation
+Author: "Taylor C. Richberger" <taylor.richberger@procern.com>
+Section: Programming
+
+Format: HTML
+Index: /usr/share/doc/python3-asyncinotify/html/index.html
+Files: /usr/share/doc/python3-asyncinotify/html/*.html

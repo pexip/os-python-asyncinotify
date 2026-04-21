@@ -1,0 +1,34 @@
+python-asyncinotify (4.4.4-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update Standards-Version.
+
+ -- Edward Betts <edward@4angle.com>  Tue, 21 Apr 2026 11:53:11 +0100
+
+python-asyncinotify (4.4.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Remove debian/gbp.conf, switch to dgit.
+
+ -- Edward Betts <edward@4angle.com>  Wed, 01 Apr 2026 09:28:01 +0100
+
+python-asyncinotify (4.4.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Remove 'Priority: optional', now the default.
+  * Update Standards-Version.
+  * Update copyright year.
+
+ -- Edward Betts <edward@4angle.com>  Sun, 15 Feb 2026 09:13:13 +0000
+
+python-asyncinotify (4.3.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Edward Betts <edward@4angle.com>  Sat, 22 Nov 2025 10:52:11 +0800
+
+python-asyncinotify (4.2.1-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #1118266)
+
+ -- Edward Betts <edward@4angle.com>  Fri, 17 Oct 2025 16:07:19 +0100

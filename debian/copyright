@@ -1,0 +1,33 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: asyncinotify
+Upstream-Contact: Taylor C. Richberger <taylor.richberger@procern.com>
+Source: https://github.com/ProCern/asyncinotify
+
+Files: *
+Copyright: Taylor C. Richberger <taylor.richberger@procern.com>
+License: MPL-2.0
+
+Files: test.py
+Copyright: 2019 Taylor C. Richberger
+License: MPL-2.0
+
+Files: docs/*
+Copyright: 2019-2024 ProCern
+License: MPL-2.0
+
+Files: src/asyncinotify/*
+Copyright: 2019-2023 Taylor C. Richberger
+License: MPL-2.0
+
+Files: src/asyncinotify/_ffi.py
+Copyright: 2019 Taylor C. Richberger
+License: MPL-2.0
+
+Files: debian/*
+Copyright: 2025-2026 Edward Betts <edward@4angle.com>
+License: MPL-2.0
+
+
+License: MPL-2.0
+ On Debian systems, the full text of the Mozilla Public License
+ version 2.0 can be found in the file '/usr/share/common-licenses/MPL-2.0'.
