@@ -1,6 +1,7 @@
 Source: python-asyncinotify
-Maintainer: Home Assistant Team <team+homeassistant@tracker.debian.org>
-Uploaders:
+Maintainer: Pexip AS <packaging@pexip.com>
+XSBC-Pexip-Original-Maintainer: Home Assistant Team <team+homeassistant@tracker.debian.org>
+XSBC-Pexip-Original-Uploaders:
  Edward Betts <edward@4angle.com>,
 Section: python
 Build-Depends:
@@ -19,6 +20,7 @@ Homepage: https://github.com/ProCern/asyncinotify
 Vcs-Browser: https://salsa.debian.org/homeassistant-team/deps/python-asyncinotify
 Vcs-Git: https://salsa.debian.org/homeassistant-team/deps/python-asyncinotify.git
 Testsuite: autopkgtest-pkg-pybuild
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: python3-asyncinotify
 Architecture: all
