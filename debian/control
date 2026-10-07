@@ -7,7 +7,7 @@ Section: python
 Build-Depends:
  debhelper-compat (= 13),
  dh-sequence-python3,
- dh-sequence-sphinxdoc <!nodoc>,
+# dh-sequence-sphinxdoc <!nodoc>,
  flit,
  pybuild-plugin-pyproject,
  python3-all,

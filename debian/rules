@@ -4,6 +4,8 @@ export PYBUILD_TEST_ARGS=test.py
 %:
 	dh $@ --buildsystem=pybuild
 
-override_dh_auto_build:
-	dh_auto_build $@ --buildsystem=pybuild
-	cd docs; PYTHONPATH=$(CURDIR)/src LC_ALL=C.UTF-8 LANGUAGE=C.UTF-8 sphinx-build -bhtml -d _build/doctrees . _build/html
+# override_dh_auto_build:
+# 	dh_auto_build $@ --buildsystem=pybuild
+#	cd docs; PYTHONPATH=$(CURDIR)/src LC_ALL=C.UTF-8 LANGUAGE=C.UTF-8 sphinx-build -bhtml -d _build/doctrees . _build/html
+
+override_dh_installdocs:
